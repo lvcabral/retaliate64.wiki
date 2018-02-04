@@ -1,1 +1,3 @@
-Welcome to the retaliate64 wiki!
+# Retaliate Memory Map
+
+![](http://lvcabral.com/images/C64/retaliate-memorymap-v03.png)
